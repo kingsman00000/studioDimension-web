@@ -270,6 +270,7 @@ button:focus-visible {
   z-index: 2;
   width: 100%;
   padding: 0 var(--gutter) clamp(2.5rem, 6vw, 5rem);
+  pointer-events: none;
 }
 
 .hero__eyebrow {
@@ -296,12 +297,30 @@ button:focus-visible {
   left: var(--gutter);
   bottom: 2rem;
   z-index: 2;
+  pointer-events: none;
   display: flex;
   align-items: center;
   gap: 0.6rem;
   font-size: 0.78rem;
   letter-spacing: 0.08em;
   color: var(--ink-soft);
+}
+
+.hero__hint {
+  position: absolute;
+  right: var(--gutter);
+  bottom: 2rem;
+  z-index: 2;
+  pointer-events: none;
+  font-size: 0.75rem;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  transition: opacity .4s ease;
+}
+
+.hero__hint.is-hidden {
+  opacity: 0;
 }
 
 .hero__scroll svg {
