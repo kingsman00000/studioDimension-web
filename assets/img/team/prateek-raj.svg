@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 400" fill="none">
+  <rect width="320" height="400" fill="#ddd3c1"/>
+  <circle cx="160" cy="148" r="46" stroke="#55504a" stroke-width="2.5" stroke-opacity="0.45"/>
+  <path d="M78 332c0-46 37-82 82-82s82 36 82 82" stroke="#55504a" stroke-width="2.5" stroke-opacity="0.45"/>
+  <text x="160" y="374" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="600" letter-spacing="3" fill="#55504a">PR</text>
+</svg>
